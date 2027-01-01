@@ -1,5 +1,5 @@
-secretsprovider: awskms://alias/digishelf-pulumi?region=ap-southeast-4
-encryptedkey: AQICAHg97YS/S0BRwpEZ0yWi9DWTCDqjRwLRDRuu48bFTnGlMwG21yrKD4NzdaRVK7H+qJy3AAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMr669z1bcTcMx0SquAgEQgDtvP9oUnAtU3Tepvk13W4+AbbPG1vUVfsIxmUod5pRJgqWRVWGnjELYgdajyR1viGViH9KXzSbkGnW1lA==
+secretsprovider: awskms://alias/personal-website-pulumi?region=ap-southeast-2
+encryptedkey: AQICAHgY8daSZxvqu78h8R5G57BpmynaQrwCFhp+NCjarmyzLAEnecjbSpZZAXeQS6OfLgrIAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMCp0sKNIZM/9m5tC8AgEQgDuQTqMhF0sZwRJYjwJLEataZ5DD2+rQnsAbhT0EYrxMBGXCZ8+eSn0CFnuoSph8rU1FNNoMKC88b/y7BA==
 config:
   digishelf-github:environments:
     - production
