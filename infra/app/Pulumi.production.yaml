@@ -1,6 +1,6 @@
 config:
   digishelf-app:domain: digishelf.rohinchopra.com
   digishelf-app:tmdbApiKey:
-    secure: v1:9zDRoMuny9eu8NpH:sMEAXgmH+TKC7mNrugujr1KMsuwmhsYMfJMgnssl2/zR3MbVYkJKW1EKmxoTh7/J
-secretsprovider: awskms://alias/digishelf-pulumi?region=ap-southeast-4
-encryptedkey: AQICAHg97YS/S0BRwpEZ0yWi9DWTCDqjRwLRDRuu48bFTnGlMwFbBn9KWhSkwx4kbttc262fAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMLbpd1c3cz7sDz+lJAgEQgDtOW8ZQSkcJuGRQ3PNAcUXRnUZQa8W2NhH6WBlDFsBl0ByQwaC/XJa+SAHjs6bymCqoycDrJcUaoO6uUA==
+    secure: v1:7Yt5SUOuhK3UdwSS:0Y7MZUkNOGOwlUrSW1CwgTkGxi16xp9G7uwZ9fOp4tYdR5j20oWQVCKj8/bX1BFB
+secretsprovider: awskms://alias/personal-website-pulumi?region=ap-southeast-2
+encryptedkey: AQICAHgY8daSZxvqu78h8R5G57BpmynaQrwCFhp+NCjarmyzLAFdQtwOA1W6saFJQLsNlzN9AAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMuwV/G+tIKJb8aA9YAgEQgDvjB3Hq0wVGBQNRpwl6XMtPU4ShIaK2KRwDg2jyk8QBu1rAFjQniSx5vP0kp6oQ8HqpW7cMC0TP4S2xVA==

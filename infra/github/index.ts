@@ -21,7 +21,11 @@ const zone = aws.route53.getZoneOutput({
   name: hostedZone,
   privateZone: false,
 });
-const stateKey = aws.kms.getAliasOutput({ name: "alias/digishelf-pulumi" });
+// One Pulumi secrets key is shared by all my projects (KMS keys cost US$1 a month each).
+const stateKey = aws.kms.getAliasOutput({
+  name: "alias/personal-website-pulumi",
+  region: "ap-southeast-2",
+});
 
 const role = new aws.iam.Role(`${prefix}github-deploy`, {
   name: `${prefix}github-deploy`,
